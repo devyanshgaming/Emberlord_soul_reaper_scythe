@@ -1,0 +1,15 @@
+name: EmberlordSoulReaper
+version: 1.0.0
+main: com.orangemc.customweapons.EmberlordSoulReaper
+api-version: '1.21'
+author: OrangeMC
+description: OrangeMC Emberlord Soul Reaper custom weapon
+commands:
+  ocw:
+    description: OrangeMC custom weapon commands
+    usage: /ocw give <player> emberlord_soul_reaper [amount]
+    permission: ocw.admin
+permissions:
+  ocw.admin:
+    description: Allows giving OrangeMC custom weapons
+    default: op
